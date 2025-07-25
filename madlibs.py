@@ -13,13 +13,13 @@ import random
 adjectives = ["brilliant", "overcaffeinated"]
 
 # Add a new type of noun (people, AI terms, Duke references, etc.)
-nouns = ["data scientist", "Blue Devil"]
+nouns = ["Cameron Crazie", "data scientist", "Blue Devil"]
 
 # Add a verb related to coding, AI, or something fun!
 verbs = ["debugged", "fine-tuned"]
 
 # Add a cool or recognizable Duke location or tech space
-places = ["Co-Lab", "Perkins Library"]
+places = ["Co-Lab", "Perkins Library", "BC Plaza"]  
 
 # Add your favorite tool, framework, or AI-related software
 tools = ["TensorFlow", "GitHub Copilot"]
