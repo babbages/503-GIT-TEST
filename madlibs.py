@@ -10,19 +10,19 @@ import random
 # - Then commit your changes and open a pull request!
 
 # Feel free to add a new adjective!
-adjectives = ["brilliant", "overcaffeinated"]
+adjectives = ["brilliant", "overcaffeinated","imaginative"]
 
 # Add a new type of noun (people, AI terms, Duke references, etc.)
 nouns = ["data scientist", "Blue Devil"]
 
 # Add a verb related to coding, AI, or something fun!
-verbs = ["debugged", "fine-tuned"]
+verbs = ["debugged", "fine-tuned","designed"]
 
 # Add a cool or recognizable Duke location or tech space
 places = ["Co-Lab", "Perkins Library"]
 
 # Add your favorite tool, framework, or AI-related software
-tools = ["TensorFlow", "GitHub Copilot"]
+tools = ["TensorFlow", "GitHub Copilot","PyTorch"]
 
 # Select one item randomly from each list
 adj = random.choice(adjectives)
