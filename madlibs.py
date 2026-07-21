@@ -16,7 +16,7 @@ adjectives = ["brilliant", "overcaffeinated"]
 nouns = ["data scientist", "Blue Devil"]
 
 # Add a verb related to coding, AI, or something fun!
-verbs = ["debugged", "fine-tuned"]
+verbs = ["debugged", "fine-tuned", "doomscrolled"]
 
 # Add a cool or recognizable Duke location or tech space
 places = ["Co-Lab", "Perkins Library"]
