@@ -22,7 +22,7 @@ verbs = ["debugged", "fine-tuned"]
 places = ["Co-Lab", "Perkins Library"]
 
 # Add your favorite tool, framework, or AI-related software
-tools = ["TensorFlow", "GitHub Copilot"]
+tools = ["TensorFlow", "GitHub Copilot", "Gemini"]
 
 # Select one item randomly from each list
 adj = random.choice(adjectives)
