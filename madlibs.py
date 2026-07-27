@@ -13,7 +13,7 @@ import random
 adjectives = ["brilliant", "overcaffeinated"]
 
 # Add a new type of noun (people, AI terms, Duke references, etc.)
-nouns = ["data scientist", "Blue Devil"]
+nouns = ["data scientist", "Blue Devil", "lemur"]
 
 # Add a verb related to coding, AI, or something fun!
 verbs = ["debugged", "fine-tuned"]
