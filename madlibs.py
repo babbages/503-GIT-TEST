@@ -10,13 +10,13 @@ import random
 # - Then commit your changes and open a pull request!
 
 # Feel free to add a new adjective!
-adjectives = ["brilliant", "overcaffeinated"]
+adjectives = ["brilliant", "overcaffeinated", "Excellent"]
 
 # Add a new type of noun (people, AI terms, Duke references, etc.)
-nouns = ["data scientist", "Blue Devil"]
+nouns = ["data scientist", "Blue Devil", "Claude"]
 
 # Add a verb related to coding, AI, or something fun!
-verbs = ["debugged", "fine-tuned"]
+verbs = ["debugged", "fine-tuned", "post-trained"]
 
 # Add a cool or recognizable Duke location or tech space
 places = ["Co-Lab", "Perkins Library"]
